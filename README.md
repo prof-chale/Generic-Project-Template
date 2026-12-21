@@ -1,55 +1,74 @@
-# Final Report
+# Final report — [Project title]
 
-This is a generic readme file to help you get started. Always reference the provided assignment material and rubric on Canvas. One important aspect of the github repo, is that you should include all the analysis code and files your group used. Once cloned to any computer, the user should be able to re-run your analysis code without needing to rename or reconfigure your files. That's the beauty of open source collaboration with git. 10 pts are awarded for version control and 10 pts are awarded for repository functionality.
+**Team** [Names]  
+**Research question** [What question will your analysis answer?]  
+**Video** [Add a link or embed the presentation when it is ready.]
 
-![Example Figure](images/doge-i-see-you.gif)
+> Use this README as your team's final report. Replace the prompts and sample graphics with your own work. Check Canvas for the assignment instructions, rubric, and deadlines. The report is due before the video.
 
-### Video Link
+![Sample GIF to replace before submission](images/doge-i-see-you.gif)
 
-The report is due prior to the video. It would be great to embed the video. Ask if you have questions!
+## Introduction (5 points)
 
-## Introduction (5pts)
+Identify the decision maker, the organization, and the decision they face. Explain why the question matters now and how the available choices could affect the organization and the broader community.
 
-Provide context regarding your decision maker, organization, and overall decision climate. State your research question. Explain how policy decisions will affect your organization and the broader community.
+## Data summary (5 points)
 
-## Data Summary (5pts)
+Describe the source, time period, and population covered by the data. Explain what one row represents. Summarize the variables that matter to your question and explain how features such as missing values or uneven group sizes shaped your analysis.
 
-Provide a short description of the nature of the provided data set and explain how these characteristics affect your analysis methodology. Summarize the data set with basic descriptive statistics as applicable.
+## Data analytics (50 points)
 
-Notice how we can use different levels of headings to organize the text in a readme file
+Organize this section around your findings. For each finding, describe the method, show the evidence, and explain what the result tells the decision maker. Use descriptive headings, label axes and units, and discuss what the aggregate results reveal or obscure.
 
-### Brief Data Summary
+### [Main finding]
 
-Plots, tables, statistics here
+Report the size of the difference or trend. Give readers a baseline so they can judge whether the result matters.
 
-## Data Analytics (50 pts)
+![Example chart for the main finding](images/ttest_vol-01.png)
 
-Provide data analytics that add clarity to the research question. Thoroughly discuss insight obtained from your visualizations and analysis of aggregated, data. Suggest an excursion, and provide supporting analysis. Plots should be well formatted according to best practices learned in class. Discuss the advantages and challenges of performing analysis in your chosen software tool.
+*Figure 1. Replace this caption with the key comparison and its magnitude.*
 
-You can add graphics with the following syntax
+### [Excursion — what changes under a different assumption?]
 
-![Figure 1](images/ttest_vol-01.png)
+Choose one change to the baseline analysis, such as a different time period or subgroup. Explain why you chose it, repeat the analysis, and compare the results. Does your answer change?
 
-![Figure 2](images/ttest_bach_new-01.png)
+![Example chart for the excursion](images/ttest_bach_new-01.png)
 
-### Tableau Dashboard
+*Figure 2. Explain how this result compares with Figure 1.*
 
-If you choose to share analysis in Tableau, you should both include a link to the dashboard and embed screenshots
+### Software and visualization
 
-Tableau link: <https://public.tableau.com/app/profile/marc.chale/viz/tableauclassactivityextractconnection/Dashboard1>
+Discuss one advantage and one challenge of using your chosen software for this analysis. If you use Tableau, include both a dashboard link and screenshots so readers can see the relevant views directly in the report.
 
-## Conclusion (10 pts)
+[Example Tableau dashboard](https://public.tableau.com/app/profile/marc.chale/viz/tableauclassactivityextractconnection/Dashboard1)
 
-Summarize the analytical methodology and provide closure to your analytical story. Succinctly answer the research questions. Highlight the limitations of your findings and recommend future work. Do not make policy recommendations here.
+## Conclusion (10 points)
+
+Briefly summarize your approach and answer the research question using your strongest evidence. Save policy recommendations for the next section.
 
 ### Limitations
 
-Acknowledge any known limitations to data, methods, results
+Identify the most important limitation of your data or method. Explain how it affects the conclusions you can draw.
 
-### Future Work
+### Future work
 
-In the future, it would be nice to expand this project with new data sources and analytics tools.
+Describe a follow-up analysis or new data source that would address that limitation.
 
-## Policy Recommendation (10 pts)
+## Policy recommendation (10 points)
 
-Introduce a specific policy decision that your decision maker is facing. Provide a data driven recommendation for their decision. Explain probable first and second order effects of the recommendation. Explain the benefits and risks of the recommendation.
+Recommend a specific action to the decision maker. Cite the finding that supports it, describe the immediate and downstream effects, and weigh the expected benefits against the risks.
+
+## Reproducing the analysis
+
+### Repository functionality (10 points)
+
+Include all analysis code and supporting files your team used. Fill in the steps below so a teammate can reproduce your results from a fresh clone without renaming files or editing local paths.
+
+1. **Set up the software.** List the software versions, packages, and installation commands.
+2. **Locate the inputs.** Identify the data files and their paths relative to the repository root.
+3. **Run the analysis.** Give the exact commands or notebook execution order, starting from the repository root.
+4. **Check the results.** Name the expected outputs and give one value or figure a reader can verify against the report.
+
+### Version control (10 points)
+
+Use Git throughout the project. Write commit messages that explain each change. For example, `Compare subgroup estimates with the full sample` tells a reviewer what changed more clearly than `Update notebook`.
